@@ -1,0 +1,17 @@
+# Compiled binaries and distribution directory
+/dist/
+
+# Go toolchain archives
+*.tar.gz
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+
+# OS-generated files
+.DS_Store
+Thumbs.db
