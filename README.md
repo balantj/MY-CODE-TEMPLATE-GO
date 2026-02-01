@@ -11,6 +11,13 @@ GUT is a cross-platform template for creating standalone Go applications. It inc
 - **Configuration:** Manages configuration through an external `.ini` file.
 - **Self-Contained:** Designed to run without external dependencies once built.
 
+## Project Structure
+
+The project is organized into the following directories:
+
+- **`src`**: Contains the Go source code for the application.
+- **`dist`**: Contains the compiled binaries after running the build script.
+
 ## Building
 
 The project includes build scripts for both Bash (Linux/macOS) and PowerShell (Windows). The scripts will handle dependency fetching, compiling, and packaging the binaries into the `dist` directory.
