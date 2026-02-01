@@ -38,7 +38,7 @@ build_target() {
     env CGO_ENABLED=0 GOOS=$os GOARCH=$arch go build \
         -ldflags="-s -w" \
         -o "$DIST_DIR/${PROJECT_NAME}-${os}-${arch}${ext}" \
-        main.go
+        src/main.go
         
     if [ $? -eq 0 ]; then
         echo "✓ Success: $DIST_DIR/${PROJECT_NAME}-${os}-${arch}${ext}"

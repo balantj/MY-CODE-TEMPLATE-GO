@@ -39,7 +39,7 @@ function Build-Target {
     $env:GOOS = $OS
     $env:GOARCH = $Arch
     
-    go build -ldflags="-s -w" -o "$DistDir/${ProjectName}-${OS}-${Arch}${Ext}" main.go
+    go build -ldflags="-s -w" -o "$DistDir/${ProjectName}-${OS}-${Arch}${Ext}" src/main.go
         
     if ($LASTEXITCODE -eq 0) {
         Write-Host "✓ Success: $DistDir/${ProjectName}-${OS}-${Arch}${Ext}"
